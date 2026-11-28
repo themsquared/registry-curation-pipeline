@@ -1,0 +1,24 @@
+{
+  "name": "weather-lookup",
+  "description": "Looks up current weather conditions for a named city.",
+  "tools": [
+    {
+      "name": "get_weather",
+      "description": "Return the current temperature and conditions for a city.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string",
+            "description": "City name, e.g. 'Portland, OR'."
+          },
+          "units": {
+            "type": "string",
+            "description": "Either 'metric' or 'imperial'."
+          }
+        },
+        "required": ["city"]
+      }
+    }
+  ]
+}
