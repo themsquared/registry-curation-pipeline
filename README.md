@@ -1,5 +1,7 @@
 # registry-curation-pipeline
 
+> 📖 **Read the write-up:** [Scan, Pin, Verify: MCP Registry Supply-Chain Hygiene](https://webofmike.com/registry-curation-pipeline/)
+
 Scan, pin, and verify MCP tool-server manifests so a registry only serves
 what a human actually reviewed — and keeps serving exactly that, not
 whatever got swapped in after approval.
